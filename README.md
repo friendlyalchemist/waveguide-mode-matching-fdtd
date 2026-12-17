@@ -135,6 +135,4 @@ The results should be interpreted within these modelling assumptions and the lim
 
 This project was developed as part of an academic study in photonics and electromagnetic wave propagation.
 
-## License
 
-No license has been assigned yet. Add an appropriate license if you intend to permit reuse or redistribution of the code.
